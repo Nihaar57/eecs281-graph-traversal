@@ -23,8 +23,10 @@ Path reconstruction records moves on the preceding tile using `n`, `s`, `e`, `w`
 
 Build with the `Makefile` (C++17), then pipe an input file into `stdin`:
 
+```bash
 ./superMarco --queue --output M < example-M.txt
 ./superMarco -s -o L < example-L.txt
+```
 
 ## Examples
 
