@@ -37,7 +37,7 @@ make
 | `Router.h` / `Router.cpp` | BFS/DFS search with warp handling and path reconstruction |
 | `Castle.h` / `Castle.cpp` | 3D `Tile` grid construction |
 | `Tile.h` / `Tile.cpp` | Tile object definition |
-| `main.cpp` / `Tile.cpp` | Command line arguments parsing |
+| `main.cpp` | Command line arguments parsing |
 
 ## Examples
 
