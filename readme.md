@@ -1,6 +1,6 @@
 # Graph Traversal — C++
 
-A graph pathfinding solver implemented in C++, created as part of EECS 281 (Data Structures & Algorithms) at the University of Michigan. 
+A graph pathfinding solver implemented in C++, made in EECS 281 (Data Structures & Algorithms) at the University of Michigan. 
 
 ## Overview
 
