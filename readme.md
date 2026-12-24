@@ -28,26 +28,7 @@ Build with your `Makefile` (C++17), then pipe an input file into `stdin`:
 
 ## Examples
 
-| Input | Queue (`-q`) Output | Stack (`-s`) Output | Notes |
+| Input | Type | Queue (`-q`) Output | Stack (`-s`) Output |
 | --- | --- | --- | --- |
-| `example-M.txt` | `example-qm-out.txt` | `example-sm-out.txt` | Grid-based input; also shows a warp (`p`) in BFS output |
-| `example-L.txt` | `example-ql-out.txt` | `example-sl-out.txt` | Coordinate-list input |
-
-<details>
-<summary>Map mode input (<code>example-M.txt</code>) &amp; BFS map output (<code>example-qm-out.txt</code>)</summary>
-
-```text
-M
-2
-4
-//sample M mode input file with two 4x4 rooms
-//castle room 0
-.C..
-....
-...S
-#.1#
-//castle room 1
-....
-#...
-.!..
-#...
+| `example-M.txt` | Grid-based input | `example-qm-out.txt` | `example-sm-out.txt` |
+| `example-L.txt` | Coordinate-list input | `example-ql-out.txt` | `example-sl-out.txt` |
