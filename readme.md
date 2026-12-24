@@ -8,7 +8,7 @@ Given a multi-room castle map, finds a valid path from the start (S) to the Coun
 
 The castle is represented as a 3D grid (room, row, column) and supports both depth-first and breadth-first search depending on the selected mode.
 
-Warp tiles (0–9) allow transitions between rooms while preserving position.
+Warp tiles (0–9) allow transitions between rooms whilst preserving room-relative position.
 
 ## Modes
 
@@ -16,13 +16,13 @@ Warp tiles (0–9) allow transitions between rooms while preserving position.
 | ---------------- | ----------- | ------------------------------------- |
 | `--stack` / `-s` | DFS         | Depth-first traversal using a stack   |
 | `--queue` / `-q` | BFS         | Breadth-first traversal using a queue |
-| `--output M`     | Map Output  | Prints castle with path overlay       |
-| `--output L`     | List Output | Prints path as coordinate list        |
+| `--output M`     | Map Output  | Prints castle with path overlay with letters representing cardinal directions      |
+| `--output L`     | List Output | Prints path as coordinate list of coordinates in format (room, row, col, direction)        |
 
 ## Usage
 
 ```
-./superMarco [--stack|--queue] [--output M|L]
+./superMarco [--stack|--queue] [--output M|L] [input_file.txt]
 ```
 
 Input is read from `stdin` in one of two modes:
@@ -30,7 +30,7 @@ Input is read from `stdin` in one of two modes:
 - **Map mode (M):** grid-based room layouts  
 - **List mode (L):** coordinate-based tile definitions
 
-See input file format in `example-L.txt` and `example-M.txt`. 
+See `example-L.txt` or `example-M.txt` for input file formatting. 
 
 ## Files
 
@@ -43,6 +43,7 @@ See input file format in `example-L.txt` and `example-M.txt`.
 | `Tile.cpp`   | Tile metadata and path tracking           |
 | `example-L.txt`   | Coordinate list example input file    |
 | `example-M.txt`   | Map example input file          |
+
 
 ## Tools
 
