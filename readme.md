@@ -41,6 +41,8 @@ See input file format in `example-L.txt` and `example-M.txt`.
 | `Router.cpp` | BFS/DFS traversal and path reconstruction |
 | `Castle.cpp` | Castle grid representation                |
 | `Tile.cpp`   | Tile metadata and path tracking           |
+| `example-L.txt`   | Coordinate list example input file    |
+| `example-M.txt`   | Map example input file          |
 
 ## Tools
 
