@@ -28,7 +28,7 @@ Build with the `Makefile` (C++17), then pipe an input file into `stdin`:
 
 ## Examples
 
-| Input | Type | Queue (`-q`) Output | Stack (`-s`) Output |
+| Input | Type | Queue Output | Stack Output |
 | --- | --- | --- | --- |
 | [`example-M.txt`](example-M.txt) | Grid-based input | [`example-qm-out.txt`](example-qm-out.txt) | [`example-sm-out.txt`](example-sm-out.txt) |
 | [`example-L.txt`](example-L.txt) | Coordinate-list input | [`example-ql-out.txt`](example-ql-out.txt) | [`example-sl-out.txt`](example-sl-out.txt) |
