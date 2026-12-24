@@ -1,52 +1,28 @@
 # Graph Traversal — C++
 
-A graph pathfinding solver implemented in C++, made in EECS 281 (Data Structures & Algorithms) at the University of Michigan. 
+A 3D pathfinding solver implemented in C++ for EECS 281 (Data Structures & Algorithms) at the University of Michigan[cite: 3, 4, 6].
 
 ## Overview
 
-Given a multi-room castle map, finds a valid path from the start (S) to the Countess (C) while navigating walls, hazards, and warp tiles between rooms.
+Given a multi-room castle represented as a 3D grid `(room, row, col)`, the solver searches from the start tile (`S`) to the Countess (`C`) using either depth-first search (stack) or breadth-first search (queue)[cite: 1, 4, 6]. Traversal avoids walls (`#`) and hazards (`!`), and supports warp tiles (`0`–`9`) that port to the matching room index at the same `(row, col)` coordinates when that destination is valid and unvisited[cite: 1, 4, 6].
 
-The castle is represented as a 3D grid (room, row, column) and supports both depth-first and breadth-first search depending on the selected mode.
+## CLI Options & Modes
 
-Warp tiles (0–9) allow transitions between rooms whilst preserving room-relative position.
+One of `--stack` or `--queue` is required (specifying both or neither exits with an error).
 
-## Modes
+| Flag | Short | Description |
+| --- | --- | --- |
+| `--stack` | `-s` | DFS traversal using a stack (back of a `std::deque`)[cite: 3, 4] |
+| `--queue` | `-q` | BFS traversal using a queue (front of a `std::deque`)[cite: 3, 4] |
+| `--output M\|L` | `-o` | Output format: `M` (default) for map overlay, `L` for coordinate list[cite: 3, 6] |
+| `--help` | `-h` | Prints usage information and exits[cite: 3] |
 
-| Flag             | Mode        | Description                           |
-| ---------------- | ----------- | ------------------------------------- |
-| `--stack` / `-s` | DFS         | Depth-first traversal using a stack   |
-| `--queue` / `-q` | BFS         | Breadth-first traversal using a queue |
-| `--output M`     | Map Output  | Prints castle with path overlay with letters representing cardinal directions      |
-| `--output L`     | List Output | Prints path as coordinate list of coordinates in format (room, row, col, direction)        |
+Path reconstruction records moves on the preceding tile using `n`, `s`, `e`, `w` for cardinal steps and `p` for warp ports.
 
-## Usage
+## Build & Usage
 
-```
-./superMarco [--stack|--queue] [--output M|L] [input_file.txt]
-```
+Build with your `Makefile` (C++17), then pipe an input file into `stdin`[cite: 3, 6]:
 
-Input is read from `stdin` in one of two modes:
-
-- **Map mode (M):** grid-based room layouts  
-- **List mode (L):** coordinate-based tile definitions
-
-See `example-L.txt` or `example-M.txt` for input file formatting. 
-
-## Files
-
-| File         | Description                               |
-| ------------ | ----------------------------------------- |
-| `main.cpp`   | Argument parsing and program entry        |
-| `Runner.cpp` | Input handling and output formatting      |
-| `Router.cpp` | BFS/DFS traversal and path reconstruction |
-| `Castle.cpp` | Castle grid representation                |
-| `Tile.cpp`   | Tile metadata and path tracking           |
-| `example-L.txt`   | Coordinate list example input file    |
-| `example-M.txt`   | Map example input file          |
-
-
-## Tools
-
-- **Language:** C++17
-- **Build:** Makefile
-- **IDE:** VS Code
+```bash
+./superMarco --queue --output M < example-M.txt
+./superMarco -s -o L < example-L.txt
