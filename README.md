@@ -33,14 +33,11 @@ make
 
 | File | Description |
 | --- | --- |
-| `main.cpp` | `getopt_long` flag parsing, validation, and `Runner` invocation |
-| `Runner.h` / `Runner.cpp` | Input parsing (`M`/`L`), orchestration, and map/list output formatting |
-| `Router.h` / `Router.cpp` | BFS/DFS search with per-search discovery IDs, warp handling, and path reconstruction |
-| `Castle.h` / `Castle.cpp` | 3D `Tile` grid, bounds/validity checks, warp detection, and start/goal coordinates |
-| `Tile.h` / `Tile.cpp` | Tile type, discovery ID, predecessor coordinates, and move character |
+| `Runner.h` / `Runner.cpp` | Input parsing and output file formatting |
+| `Router.h` / `Router.cpp` | BFS/DFS search with warp handling and path reconstruction |
+| `Castle.h` / `Castle.cpp` | 3D `Tile` grid construction |
+| `Tile.h` / `Tile.cpp` | Tile object definition |
 | `example-M.txt` / `example-L.txt` | Sample map and coordinate-list inputs |
-| `example-qm-out.txt` / `example-sm-out.txt` | Sample BFS and DFS map outputs |
-| `example-ql-out.txt` / `example-sl-out.txt` | Sample BFS and DFS list outputs |
 
 ## Examples
 
