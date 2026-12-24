@@ -24,9 +24,23 @@ Path reconstruction records moves on the preceding tile using `n`, `s`, `e`, `w`
 Build with the `Makefile` (C++17), then pipe an input file into `stdin`:
 
 ```bash
+make
 ./superMarco --queue --output M < example-M.txt
 ./superMarco -s -o L < example-L.txt
 ```
+
+## Files
+
+| File | Description |
+| --- | --- |
+| `main.cpp` | `getopt_long` flag parsing, validation, and `Runner` invocation |
+| `Runner.h` / `Runner.cpp` | Input parsing (`M`/`L`), orchestration, and map/list output formatting |
+| `Router.h` / `Router.cpp` | BFS/DFS search with per-search discovery IDs, warp handling, and path reconstruction |
+| `Castle.h` / `Castle.cpp` | 3D `Tile` grid, bounds/validity checks, warp detection, and start/goal coordinates |
+| `Tile.h` / `Tile.cpp` | Tile type, discovery ID, predecessor coordinates, and move character |
+| `example-M.txt` / `example-L.txt` | Sample map and coordinate-list inputs |
+| `example-qm-out.txt` / `example-sm-out.txt` | Sample BFS and DFS map outputs |
+| `example-ql-out.txt` / `example-sl-out.txt` | Sample BFS and DFS list outputs |
 
 ## Examples
 
