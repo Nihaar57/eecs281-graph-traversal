@@ -23,6 +23,31 @@ Path reconstruction records moves on the preceding tile using `n`, `s`, `e`, `w`
 
 Build with your `Makefile` (C++17), then pipe an input file into `stdin`:
 
-```bash
 ./superMarco --queue --output M < example-M.txt
 ./superMarco -s -o L < example-L.txt
+
+## Examples
+
+| Input | Queue (`-q`) Output | Stack (`-s`) Output | Notes |
+| --- | --- | --- | --- |
+| `example-M.txt` | `example-qm-out.txt` | `example-sm-out.txt` | Grid-based input; also shows a warp (`p`) in BFS output |
+| `example-L.txt` | `example-ql-out.txt` | `example-sl-out.txt` | Coordinate-list input |
+
+<details>
+<summary>Map mode input (<code>example-M.txt</code>) &amp; BFS map output (<code>example-qm-out.txt</code>)</summary>
+
+```text
+M
+2
+4
+//sample M mode input file with two 4x4 rooms
+//castle room 0
+.C..
+....
+...S
+#.1#
+//castle room 1
+....
+#...
+.!..
+#...
