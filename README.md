@@ -4,7 +4,7 @@ A 3D pathfinding solver implemented in C++ for EECS 281 (Data Structures & Algor
 
 ## Overview
 
-Given a multi-room castle represented as a 3D grid `(room, row, col)`, the solver searches from the start tile (`S`) to the Countess (`C`) using either depth-first search or breadth-first search. Traversal avoids walls (`#`) and hazards (`!`), and supports warp tiles (`0`–`9`) that teleport to the corresponding room at the same `(row, col)` coordinates. 
+Given a multi-room castle represented as a 3D grid `(room, row, col)` of tiles, the solver searches from the start tile (`S`) to the Countess tile (`C`) using either depth-first search or breadth-first search. Traversal avoids walls (`#`) and hazards (`!`), and supports warp tiles (`0`–`9`) that teleport to the corresponding room at the same `(row, col)` coordinates. 
 
 ## Modes
 
