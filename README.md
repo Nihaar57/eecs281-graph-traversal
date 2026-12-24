@@ -1,4 +1,4 @@
-# Graph Traversal — C++
+# Graph Traversal
 
 A 3D pathfinding solver implemented in C++ for EECS 281 (Data Structures & Algorithms) at the University of Michigan.
 
