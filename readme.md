@@ -30,6 +30,8 @@ Input is read from `stdin` in one of two modes:
 - **Map mode (M):** grid-based room layouts  
 - **List mode (L):** coordinate-based tile definitions
 
+See input file format in `example-L.txt` and `example-M.txt`. 
+
 ## Files
 
 | File         | Description                               |
